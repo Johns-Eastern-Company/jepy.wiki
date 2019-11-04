@@ -28,5 +28,5 @@ client.check(claim_num = '012345', from_date = '20110101', to_date = '20170615')
 ```
 Results for all will always be a list of dictionaries.
 ```
-[{'check_amount': 100.50, 'check_num': 0001, ..., 'voided_yn': 'N'}, {'check_amount': 285.75, 'check_num': 0005, ..., 'voided_yn': 'Y'} ...]
+[{'check_amount': 100.50, 'check_num': 0001, ..., 'voided_yn': 'N'}, {'check_amount': 285.75, 'check_num': 0005, ..., 'voided_yn': 'Y'}, ...]
 ```
