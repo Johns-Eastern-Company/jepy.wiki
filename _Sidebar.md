@@ -4,7 +4,7 @@
   <li><a href="https://github.com/JECO/jepy/wiki/Making-Calls">Making Calls</a></li>
   <li><a href="https://github.com/JECO/jepy/wiki/Endpoints">Endpoints</a></li>
     <ul>
-      <li><a href="https://github.com/JECO/jepy/wiki/Endpoint:-Claims">Checks</a></li>
+      <li><a href="https://github.com/JECO/jepy/wiki/Endpoint:-Checks">Checks</a></li>
       <li><a href="https://github.com/JECO/jepy/wiki/Endpoint:-Claims">Claims</a></li>
       <li><a href="https://github.com/JECO/jepy/wiki/Endpoint:-Claims">Notes</a></li>
     </ul>
