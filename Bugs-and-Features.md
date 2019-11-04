@@ -1,4 +1,4 @@
-To report a bug, please use the "New issue" button on the project's [Issues page](https://github.com/JECO/jepy/issues). You may also contact the help desk below to report bugs.
+To report a bug, please use the "New issue" button on the project's [issues page](https://github.com/JECO/jepy/issues). You may also contact the help desk below to report bugs.
 
 Please submit a ticket at the [Johns Eastern Helpdesk](https://je.zendesk.com/hc/en-us/requests/new) for all feature requests. 
 
