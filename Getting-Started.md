@@ -1,5 +1,3 @@
-## Getting Started
-
 Jepy is designed to handle the JWT authentication required by the API for you easily.
 
 Import Jepy and set up the client.
