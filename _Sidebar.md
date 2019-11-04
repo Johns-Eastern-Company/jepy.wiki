@@ -1,7 +1,7 @@
 <ul>
   <li><a href="https://github.com/JECO/jepy/wiki">Home</a></li>
   <li><a href="https://github.com/JECO/jepy/wiki/Getting-Started">Getting Started</a></li>
-  <li><a href="https://github.com/JECO/jepy/wiki/Making-Calls">Making Calls</a></li>
+  <li><a href="https://github.com/JECO/jepy/wiki/Making-Requests">Making Requests</a></li>
   <li><a href="https://github.com/JECO/jepy/wiki/Endpoints">Endpoints</a></li>
     <ul>
       <li><a href="https://github.com/JECO/jepy/wiki/Endpoint:-Checks">Checks</a></li>
