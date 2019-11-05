@@ -17,7 +17,6 @@ client.detail_by_claim('012345')
 [{'accident_description': 'Wind caused damage to roof.', ..., 'supervisor': 'James, Guy', 'team_assistant': 'Doe, John'}]
 ```
 Note that the dictionary containing the results is in a list. This is because some claims may have multiple parties, and thus will have multiple rows returned as a list of dictionaries.
-See the bottom of this page for a full list of fields returned in the dictionary.
 <br><br/><br><br/>
 ### `all_claims_detail`
 To get the same detail for all claims, use the `all_claims_detail` function with no arguments.
