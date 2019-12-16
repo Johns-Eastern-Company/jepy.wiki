@@ -7,6 +7,7 @@
       <li><a href="https://github.com/JECO/jepy/wiki/Endpoint:-Checks">Checks</a></li>
       <li><a href="https://github.com/JECO/jepy/wiki/Endpoint:-Claims">Claims</a></li>
       <li><a href="https://github.com/JECO/jepy/wiki/Endpoint:-Notes">Notes</a></li>
+      <li><a href="https://github.com/JECO/jepy/wiki/Endpoint:-Reserves">Reserves</a></li>
     </ul>
   <li><a href="https://github.com/JECO/jepy/wiki/Troubleshooting">Troubleshooting</a></li>
   <li><a href="https://github.com/JECO/jepy/wiki/Dependencies">Dependencies</a></li>
