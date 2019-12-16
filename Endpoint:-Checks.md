@@ -1,6 +1,6 @@
 ## Calling the /checks endpoint.
-### `check`
-The `check` function takes one to three keyword arguments. 
+### `checks`
+The `checks` function takes one to three keyword arguments. 
 * claim_num
 * from_date
 * to_date
@@ -8,7 +8,7 @@ The dates will be formatted by the `datetime` module automatically.
 <br><br/>
 ### Examples
 ```python
-client.check()
+client.checks()
 ```
 Note that at least one keyword argument is required, the server will reject calls with no arguments.
 ```diff
@@ -16,15 +16,15 @@ Note that at least one keyword argument is required, the server will reject call
 ```
 Checks for a specific claim.
 ```python
-client.check(claim_num = '012345')
+client.checks(claim_num = '012345')
 ```
 Getting all checks after a date.
 ```python
-client.check(from_date = '20190101')
+client.checks(from_date = '20190101')
 ```
 Getting all checks for a claim between two dates.
 ```python
-client.check(claim_num = '012345', from_date = '20110101', to_date = '20170615')
+client.checks(claim_num = '012345', from_date = '20110101', to_date = '20170615')
 ```
 Results for all will always be a list of dictionaries.
 ```
