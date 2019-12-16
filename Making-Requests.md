@@ -8,7 +8,7 @@ Let's look at an example. we'll extract some information running the `detail_by_
 >>> from jepy import Jepy
 >>> creds = {'user_id': '0123456789', 'password': '0123456789876543210'}
 >>> client = Jepy(**creds)
->>> call = client.detail_by_claim('012345')
+>>> call = client.claims(claim_num = '012345')
 >>> for i in call: print(f"Status: {i['claim_status']}, Description: {i['accident_description']}")
 ...
 Status: Reopened, Description: Wind caused damage to roof.
