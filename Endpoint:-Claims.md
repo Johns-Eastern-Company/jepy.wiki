@@ -32,5 +32,5 @@ client.claims(claim_num = '012345', detailed_list = True)
 ```
 Note that passing multiple keyword arguments will give an error. Specifying a claim number will automatically provide detailed output, this error is meant to help prevent confusion over trying to get a result and erroneously leaving in an extra argument. 
 ```diff
-lib.jepy_exceptions.ArgumentError: Too many keyword arguments, use only one.
+- lib.jepy_exceptions.ArgumentError: Too many keyword arguments, use only one.
 ```
