@@ -1,8 +1,8 @@
 ## Calling the /notes endpoint.
-### `note_by_claim`
-The `note_by_claim` function takes one positional argument, the claim number in question. 
+### `notes`
+The `notes` function takes one positional argument, the claim number in question. 
 ```python
-client.note_by_claim('012345')
+client.notes('012345')
 ```
 Results will always be a list of dictionaries.
 ```
