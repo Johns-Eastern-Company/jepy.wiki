@@ -26,6 +26,7 @@ client.claims(detailed_list = True)
 [{'accident_description': 'Wind caused damage to roof.', ..., 'supervisor': 'James, Guy', 'team_assistant': 'Doe, John'}, {'accident_description': 'Lightning struck chimney.', ..., 'supervisor': 'Adams, Gwen', 'team_assistant': 'Bar, Fred'},  ...]
 ```
 <br>
+
 ```python
 client.claims(claim_num = '012345', detailed_list = True)
 ```
