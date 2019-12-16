@@ -1,28 +1,35 @@
 ## Calling the /claims endpoint.
-### `all_claims`
-To get a list of all claims, use the `all_claims` function with no arguments.
+### `claims`
+To get a list of all claims, use the `claims` function with no arguments.
 ```python
-client.all_claims()
+client.claims()
 ```
 ```
 [012345, 012346, 012347, ...]
 ```
-<br><br/>
-### `detail_by_claim`
-To get detail of one claim, use the `detail_by_claim` function with the sole positional argument as the claim number.
+<br>
+
+To get detail of one claim, send the claim number as a keyword argument of 'claim_num'.
 ```python
-client.detail_by_claim('012345')
+client.claims(claim_num = '012345')
 ```
 ```
 [{'accident_description': 'Wind caused damage to roof.', ..., 'supervisor': 'James, Guy', 'team_assistant': 'Doe, John'}]
 ```
 Note that the dictionary containing the results is in a list. This is because some claims may have multiple parties, and thus will have multiple rows returned as a list of dictionaries.
-<br><br/><br><br/>
-### `all_claims_detail`
-To get the same detail for all claims, use the `all_claims_detail` function with no arguments.
+<br>
+To get the same detail information but for all claims, pass the 'detailed_list' keyword argument with a value of True.
 ```python
-client.all_claims_detail()
+client.claims(detailed_list = True)
 ```
 ```
 [{'accident_description': 'Wind caused damage to roof.', ..., 'supervisor': 'James, Guy', 'team_assistant': 'Doe, John'}, {'accident_description': 'Lightning struck chimney.', ..., 'supervisor': 'Adams, Gwen', 'team_assistant': 'Bar, Fred'},  ...]
+```
+<br>
+```python
+client.claims(claim_num = '012345', detailed_list = True)
+```
+Note that passing multiple keyword arguments will give an error. Specifying a claim number will automatically provide detailed output, this error is meant to help prevent confusion over trying to get a result and erroneously leaving in an extra argument. 
+```diff
+lib.jepy_exceptions.ArgumentError: Too many keyword arguments, use only one.
 ```
