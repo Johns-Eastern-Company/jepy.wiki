@@ -1,5 +1,12 @@
 Version 1.0.0 has brought some changes that will break compatibility in existing scripts.
 
+## Server Status
+Running `print(Jepy())` will no longer provide server status. This has been moved to a isolated function to reduce confusion. Import `status` from the package and then use it, `print(status())`.
+```python
+from jepy import status
+print(status())
+```
+
 ## Responses
 Requests now return a `JepyServerResponse` object which inherits from the `quick_rest.ServerResponse` object. This object has methods that allow you to easily manipulate data. 
 
