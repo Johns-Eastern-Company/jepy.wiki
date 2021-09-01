@@ -24,7 +24,8 @@ The `results` for all will always be a list of dictionaries.
 [{'check_amount': 100.50, 'check_num': 0001, ..., 'voided_yn': 'N'}, {'check_amount': 285.75, 'check_num': 0005, ..., 'voided_yn': 'Y'}, ...]
 ```
 Note that at least one keyword argument is required, the server will reject calls with no arguments. Using `JepyServerResponse.auto()` will raise a `ServerError` in this case. 
-So `client.checks().auto()` will result in:
+
+For example, `client.checks().auto()` will result in:
 ```diff
 - jepy.jepy_exceptions.ServerError: ['At least one keyword argument is required.']
 ```
