@@ -14,3 +14,5 @@ Then use the client you've set up to make calls.
 ```python
 client.claims(claim_num = '012345')
 ```
+
+Endpoints return responses as `JepyServerResponse` objects.
