@@ -1,6 +1,6 @@
 ## Calling the /notes endpoint.
 ### `notes`
-The `notes` function takes one positional argument, the claim number in question. Results will always be a list of dictionaries.
+The `notes` function takes one positional argument, the claim number in question. The `results` will always be a list of dictionaries.
 ```python
 notes = client.notes('012345')
 print(notes.auto())
