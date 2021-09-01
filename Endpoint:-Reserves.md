@@ -19,7 +19,7 @@ All reserve data for claims with loss dates between two dates.
 ```python
 client.reserves(from_date = '20110101', to_date = '20170615')
 ```
-Results for all will always be a list of dictionaries.
+The `results` for all will always be a list of dictionaries.
 ```python
 print(response.auto())
 ...
