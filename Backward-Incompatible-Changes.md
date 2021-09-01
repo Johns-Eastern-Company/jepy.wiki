@@ -29,6 +29,7 @@ As mentioned above, this change was made because a `JepyServerResponse` object h
 
 ## Client Instantiation 
 While compatibility is not broken yet on this, it is worth mentioning that using `'user_id'` will raise a warning now. This should be set to `'username'` as it will be removed in a future release.
+
 Previously:
 ```python
 >>> from jepy import Jepy
